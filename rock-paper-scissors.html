@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock paper scissors</title>
+</head>
+<body>
+
+
+
+    <!-- Algorythm
+Math.random is genaret random number from 0 to 1 .
+divided 0 to 1 into 3 part . 
+0 --------- 1/3 ----------- 2/3 ----------- 1
+   rock             paper         scissor
+
+
+** const and let used in only scope or bracket
+
+
+
+
+
+-->
+
+
+    <p>Rock Paper Scissors</p>
+
+
+
+
+
+    <button onclick="
+    const randomnum =  (Math.random());
+
+    let compMove = '';
+    
+    if (randomnum >= 0 && randomnum < 1/3) {
+        compMove = 'rock';
+        } else if (randomnum >= 1/3 && randomnum < 2/3) {
+        compMove ='paper';
+        } else {
+        compMove = 'scissors'; 
+        }
+
+    // console.log(compMove)
+         
+    let Result = ''
+    if (compMove === 'rock') {
+        Result ='Tie';
+    } else if (compMove === 'paper') {
+        Result = 'Loss';
+    } else {
+        Result = 'Wins'
+     }
+
+    // console.log(Result);
+
+    alert(`Your turn is Rock, Computer turn is ${compMove}, You are ${Result}`);
+    
+    ">Rock</button>
+
+
+    <button onclick="
+    const randomnum1 =  (Math.random());
+
+    let compMove1 = '';
+    
+    if (randomnum1 >= 0 && randomnum1 < 1/3) {
+        compMove1 = 'rock';
+        } else if (randomnum1 >= 1/3 && randomnum1 < 2/3) {
+        compMove1 ='paper';
+        } else {
+        compMove1 = 'scissors'; 
+        }
+
+    console.log(compMove1)
+         
+    let Result1 = ''
+    if (compMove1 === 'paper') {
+        Result1 ='Tie';
+    } else if (compMove1 === 'scissors') {
+        Result1 = 'Loss';
+    } else {
+        Result1 = 'Wins'
+     }
+
+    // console.log(Result1);
+
+    alert(`Your turn is Paper, Computer turn is ${compMove1}, You are ${Result1}`);
+
+    ">Paper</button>
+
+    
+    <button onclick="
+    const randomnum2 =  (Math.random());
+
+    let compMove2 = '';
+    
+    if (randomnum2 >= 0 && randomnum2 < 1/3) {
+        compMove2 = 'rock';
+        } else if (randomnum2 >= 1/3 && randomnum2 < 2/3) {
+        compMove2 ='paper';
+        } else {
+        compMove2 = 'scissors'; 
+        }
+
+    console.log(compMove2)
+         
+    let Result2 = ''
+    if (compMove2 === 'scissors') {
+        Result2 ='Tie';
+    } else if (compMove2 === 'rock') {
+        Result2 = 'Loss';
+    } else {
+        Result2 = 'Wins'
+     }
+
+    // console.log(Result2);
+
+    alert(`Your turn is Scissors, Computer turn is ${compMove2}, You are ${Result2}`);
+    
+    ">Scissors</button>
+
+
+</body>
+</html>
